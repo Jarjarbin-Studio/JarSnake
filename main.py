@@ -12,7 +12,7 @@ init("/home/jarjarbin/Desktop/python/JarEngine-Games/JarSnake/")
 game = Games.JEGame(use_clock=JETrue, use_input=JETrue)
 game.set_window(
     Games.JEWindow(
-        size=(800, 600),
+        size=Systems.JEVector2D(800, 600),
         fps=60,
         title="JarEngine - Snake Test",
         flags=0,
@@ -106,6 +106,7 @@ def create_segment(pos):
     game.add_entity(seg)
 
     snake_body.append(seg)
+    game.refresh()
 
 for _ in range(3):
     create_segment((400, 300))
