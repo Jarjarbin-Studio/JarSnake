@@ -1,4 +1,5 @@
 from jarengine import init, quit, JEKey_Up, JEKey_Down, JEKey_Left, JEKey_Right
+from jarengine.entity import JEEntity
 
 from sources.entities import create_music, create_snake_head, create_snake_segment, create_apple, spawn_apple, create_texts
 from sources.game import get_game, add_systems, register_events
@@ -18,7 +19,7 @@ WRAP_BORDER = True
 
 score = 0
 history = []
-snake_body: list
+snake_body: list[JEEntity]
 
 # --------------------
 # Init engine & snake game

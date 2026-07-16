@@ -7,7 +7,7 @@ from jarengine.systems import JEVector2D
 
 def get_game() -> JEGame:
     game = JEGame(use_clock=JETrue, use_input=JETrue)
-    game.set_window(JEWindow(size=JEVector2D(800, 600), fps=60, title="JarEngine - Snake Test", flags=0, depth=0, display=0, vsync=0))
+    game.set_window(JEWindow(size=JEVector2D(800, 600), fps=60, title="JarSnake", flags=0, depth=0, display=0, vsync=0))
     return game
 
 
